@@ -1,0 +1,14 @@
+# Ignore data files
+data/*.csv
+data/*.xlsx
+
+# Ignore model artifacts
+*.pkl
+*.joblib
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore notebooks checkpoints
+.ipynb_checkpoints/
